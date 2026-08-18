@@ -1,0 +1,17 @@
+spring:
+  application:
+    name: stock-advice-server
+  datasource:
+    url: ${DB_URL}
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+server:
+  port: ${SERVER_PORT:8080}
+app:
+  security:
+    jwt-secret: ${JWT_SECRET}
+    jwt-expiration-hours: ${JWT_EXPIRATION_HOURS:24}
